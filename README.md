@@ -9,27 +9,27 @@
 
 ### 🔹 模式選擇畫面
 
-<img src="images/00_main.png" width="300">
+<img src="images/00_main.png" width="250">
 
 ### 🔹 合併單一資料夾 PDF
 
-<img src="images/01.png" width="500">
+<img src="images/01_modeA.png" width="400">
 
 ### 🔹 子資料夾批次合併
 
-<img src="images/02.png" width="500">
+<img src="images/02_modeB.png" width="400">
 
 ### 🔹 手動選擇 PDF 合併
 
-<img src="images/03.png" width="500">
+<img src="images/03_modeC.png" width="400">
 
 ### 🔹 合併進度顯示
 
-<img src="images/04.png" width="400">
+<img src="images/04_combine_loding.png" width="300">
 
 ### 🔹 合併完成畫面
 
-<img src="images/05.png" width="500">
+<img src="images/05_A1_onefiles_com_OK.png" width="300">
 
 ---
 
